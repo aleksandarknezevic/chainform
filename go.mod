@@ -4,7 +4,7 @@ go 1.27.3
 
 require (
 	github.com/ethereum/go-ethereum v1.17.10
-	github.com/hashicorp/hcl/v2 v2.25.0
+	github.com/hashicorp/hcl/v2 v2.26.0
 	github.com/spf13/cobra v1.10.2
 	github.com/zclconf/go-cty v1.19.0
 )
